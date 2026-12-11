@@ -1,14 +1,11 @@
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3306/event_ticket_management?allowPublicKeyRetrieval=true&useSSL=false
-    username: root
-    password: 23MySQL
+    url: \${DB_URL:jdbc:mysql://localhost:3306/event_ticket_management?allowPublicKeyRetrieval=true&useSSL=false}
+    username: \${DB_USERNAME:root}
+    password: \${DB_PASSWORD}
     driver-class-name: com.mysql.cj.jdbc.Driver
   jmx:
     enabled: false
-
-
-
   jpa:
     hibernate:
       ddl-auto: update
@@ -17,8 +14,9 @@ spring:
       hibernate:
         format_sql: true
         dialect: org.hibernate.dialect.MySQLDialect
+
 logging:
   level:
     org:
       springframework:
-        security: DEBUG
+        security: INFO
