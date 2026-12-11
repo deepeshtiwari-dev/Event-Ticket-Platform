@@ -31,3 +31,15 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local secrets and environment files ###
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+### Logs and local runtime files ###
+*.log
+*.hprof
