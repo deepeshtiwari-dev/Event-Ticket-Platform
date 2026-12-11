@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.raghav.eventticketplatform.EventTicketPlatformApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.35 s -- in com.raghav.eventticketplatform.EventTicketPlatformApplicationTests
