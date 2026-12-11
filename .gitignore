@@ -43,3 +43,14 @@ secrets/
 ### Logs and local runtime files ###
 *.log
 *.hprof
+# Local secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Logs
+*.log
+*.hprof

@@ -8,24 +8,34 @@
         <version>4.0.1</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.raghav</groupId>
-    <artifactId>EventTicketPlatform</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
-    <name>EventTicketPlatform</name>
-    <description>EventTicketPlatform</description>
-    <url/>
+        <groupId>com.raghav</groupId>
+        <artifactId>event-ease</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+        <name>EventEase</name>
+        <description>Event management and ticket booking REST API built with Java and Spring Boot</description>
+    <url>https://github.com/deepeshtiwari-dev/Event-Ticket-Platform</url>
     <licenses>
         <license/>
     </licenses>
     <developers>
-        <developer/>
-    </developers>
+    <developer>
+        <name>Deepesh Tiwari</name>
+        <url>https://github.com/deepeshtiwari-dev</url>
+        <roles>
+            <role>Maintainer of this personal adaptation</role>
+        </roles>
+    </developer>
+</developers>
     <scm>
-        <connection/>
-        <developerConnection/>
-        <tag/>
-        <url/>
-    </scm>
+    <connection>
+        scm:git:git://github.com/deepeshtiwari-dev/Event-Ticket-Platform.git
+    </connection>
+    <developerConnection>
+        scm:git:ssh://github.com/deepeshtiwari-dev/Event-Ticket-Platform.git
+    </developerConnection>
+    <tag>master</tag>
+    <url>https://github.com/deepeshtiwari-dev/Event-Ticket-Platform</url>
+</scm>
     <properties>
         <java.version>21</java.version>
     </properties>
