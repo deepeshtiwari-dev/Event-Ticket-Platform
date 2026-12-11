@@ -1,3 +1,4 @@
+
 package com.raghav.eventticketplatform.DTO;
 
 import lombok.AllArgsConstructor;
@@ -8,7 +9,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Data
 public class RegisteringDTO {
-    String username;
-    String password;
-    String Role;
+    private String username;
+    private String password;
+    private String role;
 }

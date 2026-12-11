@@ -9,16 +9,23 @@ import org.springframework.context.annotation.Configuration;
 import redis.clients.jedis.JedisPool;
 import redis.clients.jedis.JedisPoolConfig;
 
+import java.net.URI;
 import java.time.Duration;
 
 @Configuration
 public class RedisConfig {
     @Bean
-    public JedisPool jedisPool(){
-        JedisPoolConfig config = new JedisPoolConfig();
-        config.setJmxEnabled(false);
-        return new JedisPool(config,"localhost",6379);
+public JedisPool jedisPool() {
+    JedisPoolConfig config = new JedisPoolConfig();
+    config.setJmxEnabled(false);
 
+    String redisUrl = System.getenv("UPSTASH_REDIS_URL");
+
+    if (redisUrl == null || redisUrl.isBlank()) {
+        throw new IllegalStateException("UPSTASH_REDIS_URL is not configured");
+    }
+
+    return new JedisPool(config, URI.create(redisUrl));
     }
     @Bean
     public JedisBasedProxyManager<String > jedisBasedProxyManager(JedisPool jedisPool){

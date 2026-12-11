@@ -16,10 +16,14 @@ public class UserPrinciple implements UserDetails {
         this.users= users;
     }
 
-    @Override
-    public Collection<? extends GrantedAuthority> getAuthorities() {
-        return Collections.singleton(new SimpleGrantedAuthority("USER"));
-    }
+    
+@Override
+public Collection<? extends GrantedAuthority> getAuthorities() {
+    return Collections.singleton(
+        new SimpleGrantedAuthority("ROLE_" + users.getRoles().name())
+    );
+}
+
 
     @Override
     public @Nullable String getPassword() {

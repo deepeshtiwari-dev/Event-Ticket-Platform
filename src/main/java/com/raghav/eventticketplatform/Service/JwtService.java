@@ -42,7 +42,7 @@ public class JwtService {
                 .add(claims)
                 .subject(Username)
                 .issuedAt(new Date(System.currentTimeMillis()))
-                .expiration(new Date(System.currentTimeMillis()+60*60*30))
+                .expiration(new Date(System.currentTimeMillis()+60*60*1000L))
                 .and()
                 .signWith(getkey())
                 .compact();
